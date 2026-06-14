@@ -7,7 +7,7 @@ interface VoteOptionsProps {
   canReset: boolean;
 }
 
-const VoteOption = ({ onVote, onReset, canReset }: VoteOptionsProps) => {
+const VoteOptions = ({ onVote, onReset, canReset }: VoteOptionsProps) => {
   const voteTypes: VoteType[] = ['good', 'neutral', 'bad'];
   const labels: Record<VoteType, string> = {
     good: 'Good',
@@ -35,4 +35,4 @@ const VoteOption = ({ onVote, onReset, canReset }: VoteOptionsProps) => {
   );
 };
 
-export default VoteOption;
+export default VoteOptions;
